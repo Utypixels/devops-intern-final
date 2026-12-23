@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # DevOps Intern Final Assessment
 
 ## 1. Project Overview
