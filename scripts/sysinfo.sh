@@ -1,6 +1,4 @@
 #!/usr/bin/env bash
-# shellcheck source=/etc/os-release
-
 set -euo pipefail
 
 echo "=================================="
