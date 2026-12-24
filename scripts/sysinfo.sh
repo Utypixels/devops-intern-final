@@ -1,6 +1,4 @@
-
 #!/usr/bin/env bash
-
 set -euo pipefail
 
 echo "=================================="
@@ -8,7 +6,8 @@ echo "       SYSTEM INFORMATION"
 echo "=================================="
 
 echo "Hostname: $(hostname)"
-echo "Operating System: $(. /etc/os-release && echo "$PRETTY_NAME")"
+OS_NAME=$(grep '^PRETTY_NAME=' /etc/os-release | cut -d= -f2- | tr -d '"')
+echo "Operating System: $OS_NAME"
 echo "Kernel: $(uname -r)"
 echo "Architecture: $(uname -m)"
 echo "Uptime: $(uptime -p)"
